@@ -1,6 +1,6 @@
 from django.urls import path
 from .views import index, other_page,BBLoginView, profile, BBLogoutView,ProfileEditView
-app_name = 'main',
+app_name = 'main'
 urlpatterns = [
     path('accounts/login/', BBLoginView.as_view(), name='login'),
     path('accounts/profile/', profile, name='profile'),
