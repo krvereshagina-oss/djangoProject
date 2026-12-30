@@ -29,6 +29,11 @@ ALLOWED_HOSTS = []
 
 AUTH_USER_MODEL = 'main.AdvUser'
 # Application definition
+LOGIN_REDIRECT_URL = 'main:index'
+
+LOGIN_REDIRECT_URL = 'main:index'
+
+LOGOUT_REDIRECT_URL = 'main:index'
 
 INSTALLED_APPS = [
     'django.contrib.admin',
